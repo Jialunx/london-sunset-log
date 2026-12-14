@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-14",
+ "label": "meh",
+ "warm_p90": 0.136,
+ "warm_share": 0.024,
+ "cameras": 85,
+ "rounds": [
+  -10,
+  0,
+  10,
+  20
+ ],
+ "note": "TfL JamCam sky colour; label burn = vivid, meh = some colour, grey = none, null = too few cameras"
+}
