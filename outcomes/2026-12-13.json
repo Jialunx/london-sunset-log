@@ -10,5 +10,6 @@
   10,
   20
  ],
- "note": "TfL JamCam sky colour; label burn = vivid, meh = some colour, grey = none, null = too few cameras"
+ "note": "TfL JamCam sky colour; label burn = vivid, meh = some colour, grey = none, null = too few cameras; human = rating by a person watching the sunset (takes precedence when present)",
+ "human": "meh"
 }

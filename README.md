@@ -13,6 +13,10 @@ Daily sunset-colour forecasts for London, committed **before** sunset, and the o
 - `outcomes/YYYY-MM-DD.json`：当天日落后由 TfL 交通摄像头自动判定的结果。
   - `label`：`burn` 显著、`meh` 一般、`grey` 无、`null` 有效摄像头太少无法判定。
   - `warm_p90`：各摄像头天空区域暖色增量的第 90 百分位。
+  - `warm_top`：暖色增量最高的 10% 摄像头的平均值（2026-12-15 起用它判定，见下）。
+  - `vivid_top`：同上，按颜色饱和度加权（2026-12-15 起才有）。
+  - `rule`：判定用的规则版本。
+  - `human`：人在现场看到的评价（`burn` / `meh` / `grey`），可能在当晚或之后补上。有它时以它为准；自动判定保持当时提交的原样，不改。
 
 ## 方法
 
@@ -21,3 +25,6 @@ Daily sunset-colour forecasts for London, committed **before** sunset, and the o
 实测：日落前约 100 分钟用晴空画面确定每个摄像头的天空区域和色彩基线，日落前 10 分钟至后 20 分钟每 10 分钟采样一次。摄像头数据 Powered by TfL Open Data，含 OS 数据 © Crown copyright and database rights 2016。只发布数字，不发布摄像头画面。
 
 判定阈值是初始经验值，积累足够天数后会根据人工评价调整；调整会在提交记录里写明。
+
+- v1（2026-12-11 至 12-14）：`warm_p90` ≥ 0.35 为 burn，≥ 0.12 为 meh。12-13（人看：一般）和 12-14（人看：火烧云）的 `warm_p90` 都约 0.13，分不开。
+- v2（2026-12-15 起）：`warm_top` ≥ 0.21 为 burn，≥ 0.10 为 meh。0.21 取在 12-13（0.17）和 12-14（0.27）之间，只有两天依据，人工评价攒够后会重新拟合。已发布日子的自动判定不重算。
