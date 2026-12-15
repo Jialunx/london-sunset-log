@@ -22,9 +22,16 @@ Daily sunset-colour forecasts for London, committed **before** sunset, and the o
 
 晚霞指数由日落方位角上 0–400 km 的低、中、高云量计算：头顶中高云（受照云层）× 远处光路通畅程度 × 头顶无厚低云 × 无降水。云量预报来自英国气象局、ECMWF、DWD ICON、NOAA GFS、Météo-France（经 Open-Meteo，CC BY 4.0）。
 
-实测：日落前约 100 分钟用晴空画面确定每个摄像头的天空区域和色彩基线，日落前 10 分钟至后 20 分钟每 10 分钟采样一次。摄像头数据 Powered by TfL Open Data，含 OS 数据 © Crown copyright and database rights 2016。只发布数字，不发布摄像头画面。
+实测：日落前约 100 分钟用晴空画面确定每个摄像头的天空区域和色彩基线，日落前 10 分钟至后 20 分钟每 10 分钟采样一次（2026-12-15 起延长到日落后 50 分钟：伦敦冬天常在日落后 20–40 分钟才最红）。摄像头数据 Powered by TfL Open Data，含 OS 数据 © Crown copyright and database rights 2016。只发布数字，不发布摄像头画面。
 
 判定阈值是初始经验值，积累足够天数后会根据人工评价调整；调整会在提交记录里写明。
 
 - v1（2026-12-11 至 12-14）：`warm_p90` ≥ 0.35 为 burn，≥ 0.12 为 meh。12-13（人看：一般）和 12-14（人看：火烧云）的 `warm_p90` 都约 0.13，分不开。
 - v2（2026-12-15 起）：`warm_top` ≥ 0.21 为 burn，≥ 0.10 为 meh。0.21 取在 12-13（0.17）和 12-14（0.27）之间，只有两天依据，人工评价攒够后会重新拟合。已发布日子的自动判定不重算。
+
+## 朝霞（日出）· Sunrise
+
+2026-12-15 起同样记录日出。Sunrise forecasts and outcomes are logged the same way from 2026-12-15.
+
+- `sunrise/forecasts/YYYY-MM-DD.json`：前一天 **21:00** 发布，覆盖接下来 4 个日出（文件名是发布日期）。光路朝日出方位角，取日出前 20 分钟到日出后 10 分钟里最好的一刻（朝霞常在日出前最红）。字段同上，`sunset` 换成 `sunrise`。
+- `sunrise/outcomes/YYYY-MM-DD.json`：日出前 30 分钟到日出后 20 分钟每 10 分钟采样。日出时天还暗，认不出天空在哪，所以只拍前几天日落时认出了天空的摄像头，等日出后约 100 分钟天亮了再拍参照，然后用参照量之前的每一轮。判定规则与晚霞相同（`rule`），尚未针对日出单独校准。
