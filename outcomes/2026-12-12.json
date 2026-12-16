@@ -1,13 +1,23 @@
 {
  "date": "2026-12-12",
  "label": "grey",
- "warm_p90": 0.001,
+ "rule": "v3",
+ "warm_p90": 0.0,
  "warm_share": 0.0,
- "cameras": 95,
+ "warm_top": 0.009,
+ "cameras": 86,
  "rounds": [
   0,
   10,
   20
  ],
- "note": "TfL JamCam sky colour; label burn = vivid, meh = some colour, grey = none, null = too few cameras"
+ "note": "TfL JamCam sky colour; label burn = vivid, meh = some colour, grey = none, null = too few cameras; human = rating by a person watching the sunset (takes precedence when present)",
+ "revised": [
+  {
+   "label": "grey",
+   "rule": null,
+   "warm_top": null,
+   "replaced": "2026-12-16T19:37+00:00"
+  }
+ ]
 }

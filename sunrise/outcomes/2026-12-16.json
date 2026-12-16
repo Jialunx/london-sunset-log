@@ -1,11 +1,11 @@
 {
  "date": "2026-12-16",
- "label": "meh",
- "rule": "v2",
- "warm_p90": 0.048,
- "warm_share": 0.03,
- "warm_top": 0.2,
- "cameras": 67,
+ "label": "grey",
+ "rule": "v3",
+ "warm_p90": 0.0,
+ "warm_share": 0.019,
+ "warm_top": 0.099,
+ "cameras": 53,
  "rounds": [
   -20,
   -10,
@@ -14,5 +14,13 @@
   20
  ],
  "note": "TfL JamCam sky colour; label burn = vivid, meh = some colour, grey = none, null = too few cameras; human = rating by a person watching the sunrise (takes precedence when present)",
- "vivid_top": 0.062
+ "vivid_top": 0.031,
+ "revised": [
+  {
+   "label": "meh",
+   "rule": "v2",
+   "warm_top": 0.2,
+   "replaced": "2026-12-16T19:37+00:00"
+  }
+ ]
 }
