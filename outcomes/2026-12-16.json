@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
  "label": "grey",
- "rule": "v3",
+ "rule": "v4",
  "warm_p90": 0.012,
  "warm_share": 0.0,
  "warm_top": 0.048,
@@ -24,6 +24,12 @@
    "rule": "v2",
    "warm_top": 0.247,
    "replaced": "2026-12-16T19:37+00:00"
+  },
+  {
+   "label": "grey",
+   "rule": "v3",
+   "warm_top": 0.048,
+   "replaced": "2026-12-19T10:46+00:00"
   }
  ]
 }

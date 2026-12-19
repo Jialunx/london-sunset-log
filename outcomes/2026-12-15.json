@@ -1,11 +1,11 @@
 {
  "date": "2026-12-15",
  "label": "grey",
- "rule": "v3",
+ "rule": "v4",
  "warm_p90": 0.006,
  "warm_share": 0.0,
  "warm_top": 0.076,
- "cameras": 80,
+ "cameras": 79,
  "rounds": [
   -10,
   0,
@@ -22,6 +22,12 @@
    "rule": "v2",
    "warm_top": 0.153,
    "replaced": "2026-12-16T19:37+00:00"
+  },
+  {
+   "label": "grey",
+   "rule": "v3",
+   "warm_top": 0.076,
+   "replaced": "2026-12-19T10:46+00:00"
   }
  ]
 }

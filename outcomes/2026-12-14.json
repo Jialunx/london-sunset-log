@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "label": "burn",
- "rule": "v3",
+ "rule": "v4",
  "warm_p90": 0.095,
  "warm_share": 0.013,
  "warm_top": 0.235,
@@ -20,6 +20,12 @@
    "rule": null,
    "warm_top": null,
    "replaced": "2026-12-16T19:37+00:00"
+  },
+  {
+   "label": "burn",
+   "rule": "v3",
+   "warm_top": 0.235,
+   "replaced": "2026-12-19T10:46+00:00"
   }
  ]
 }
