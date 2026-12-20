@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-20",
+ "label": "meh",
+ "rule": "v4",
+ "warm_p90": 0.09,
+ "warm_share": 0.032,
+ "warm_top": 0.187,
+ "cameras": 95,
+ "rounds": [
+  0,
+  10,
+  20,
+  30,
+  40,
+  50
+ ],
+ "note": "TfL JamCam sky colour; label burn = vivid, meh = some colour, grey = none, null = too few cameras; human = rating by a person watching the sunset (takes precedence when present)",
+ "vivid_top": 0.064
+}
