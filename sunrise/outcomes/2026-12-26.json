@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-26",
+ "label": "grey",
+ "rule": "v5",
+ "warm_p90": 0.0,
+ "warm_share": 0.0,
+ "warm_top": 0.012,
+ "cameras": 56,
+ "rounds": [
+  -30,
+  -20,
+  -10,
+  0,
+  10,
+  20
+ ],
+ "note": "TfL JamCam sky colour; label burn = vivid, good = fairly good colour, meh = some colour, grey = none, null = too few cameras; human = rating by a person watching the sunrise (takes precedence when present)",
+ "vivid_top": 0.003
+}
